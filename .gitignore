@@ -1,0 +1,24 @@
+# Python junk
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# IDE junk
+.idea/
+
+# Windows junk
+Thumbs.db
+desktop.ini
+
+# Brix runtime folders (these live on P:\Brix, not in repo)
+config/
+projects/
+memory/
+rules/
+watcher/
+context/
+
+# Brix diff output
+*.brix.diff

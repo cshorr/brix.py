@@ -95,9 +95,7 @@ supports offline AI workflows
 
 helps me code faster and more efficiently
 
-Brix is an evolving toolset designed around one principle:
 
-Make development faster, not harder.
 
 🛠 Roadmap
 
